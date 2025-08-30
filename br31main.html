@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Demo styles -->
+  <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #000;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .append-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .append-buttons button {
+      display: inline-block;
+      cursor: pointer;
+      border: 1px solid #007aff;
+      color: #007aff;
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin: 0 10px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="site-header__container">
+            <div class="site-header__content">
+                <h1 class="site-header-logo">
+                    <a href="/" class="site-header-logo__link">
+                        <span class="site-header-logo__text">Baskin Robbins</span>
+                    </a>
+                </h1>
+                <nav class="site-menu">
+                    <ul class="site-menu__list">
+                        <li class="site-menu__item">
+                            <a href="//" class="site-menu__link">메뉴</a>
+                        </li>
+                        <li class="site-menu__item">
+                            <a href="//" class="site-menu__link">이벤트</a>
+                        </li>
+                        <li class="site-menu__item">
+                            <a href="//" class="site-menu__link">배달/주문</a>
+                        </li>
+                        <li class="site-menu__item">
+                            <a href="//" class="site-menu__link">ABOUT</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="site-user-menu">
+                <ul class="site-user-menu__list">
+                    <li class="site-user-menu__item">
+                        <a href="/" class="site-user-menu__link">login</a>
+                    </li>              
+                    <li class="site-user-menu__item">
+                        <a href="/" class="site-user-menu__link">join</a>
+                    </li>              
+                </ul>
+            </div>
+        </div>
+    </header>
+    <div id="content" class="main">
+        <section class="main-hero">
+            <div class="main-container">
+                <div class="swiper heroSwiper">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="main-hero-bg">
+                            <h5>이달의 맛</h5>
+                            <h3><span style="color: #7103b4;">블루베리쥬빌레</span>를 무료사이즈 up으로!</h3>
+                            <p>위싱턴에서 키운 고품질 블루베리를 샤베트, 요거트와 함께 즐기실 수 있습니다. </p>
+                        </div>    
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="main-hero-bg">
+                            <h5>비오는 날엔</h5>
+                            <h3>레디팩 2개를 <span style="color: #0241e0;">11,000원</span>에 드려요!</h3>
+                            <p>APP 전용이벤트입니다.
+                                "레이니데리 쿠폰"을 다운로드 후 사용해주세요 </p>
+                        </div>    
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="main-hero-bg">
+                            <h5>단 하루</h5>
+                            <h3>31일은 배라데이<span style="color: #ff5ea7;">무료 사이즈 UP!</span></h3>
+                            <p>위싱턴에서 키운 고품질 블루베리를 샤베트, 요거트와 함께 즐기실 수 있습니다. </p>
+                        </div>    
+                      </div>
+ 
+                    </div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+            </div>
+        </section>
+        <section class="main-gnb">
+            <div class="main-container">
+                <ul class="main-gnb__list">
+                    <li class="main-gnb__item">
+                        <img class="">
+                        <h3>매장 찾기</h3>
+                        <p>가장 빨리, 가장 시원하게</p>
+                    </li>
+                    <li class="main-gnb__item">
+                        <img class="">
+                        <h3>배달 주문</h3>
+                        <p>지금 있는 곳, 어디든지</p>
+                    </li>
+                    <li class="main-gnb__item">
+                        <img class="">
+                        <h3>퀵오더</h3>
+                        <p>누구보다도 제일 먼저</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="main-collab">
+            <div class="main-container">
+                <div class="swiper collabSwiper">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">파우치</div>
+                      <div class="swiper-slide">뱃지</div>
+                      <div class="swiper-slide">아이스크림케익</div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                  </div>
+            </div>
+        </section>
+        <section class="main-membership">
+            <p>이렇게나 다양한</p>
+            <h3><span style="color: #ff5ea7;">멤버십</span>할인</h3>
+            <img src=""
+            <div class="main-container">
+                
+                <div #swiperRef="" class="swiper membershipSwiper">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">Slide 1</div>
+                      <div class="swiper-slide">Slide 2</div>
+                      <div class="swiper-slide">Slide 3</div>
+                      <div class="swiper-slide">Slide 4</div>
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+            </div>
+        </section>
+        <section class="main-snsnow">
+            <div class="main-container">
+                
+            </div>
+        </section>
+    </div>
+    <footer class="site-footer">
+        <div class="site-footer__box">
+            <h1 class="site-footer-info__logo">
+                <!-- 이미지 css로 박기 -->
+                <span class="site-footer-info__text">baskiN robbiNs</span>
+            </h1>
+        </div>
+        <div class="site-footer__box">
+            <ul class="site-footer-policy__list">
+                <li class="site-footer-policy__item">
+                    <a href="" class="site-footer-policy__link">이용약관</a>
+                </li>
+                <li class="site-footer-policy__i tem">
+                    <a href="" class="site-footer-policy__link">점포개설문의</a>
+                </li>
+                <li class="site-footer-policy__item">
+                    <a href="" class="site-footer-policy__link">개인정보처리방침</a>
+                </li>
+            </ul>
+        </div>
+        <div class="site-footer__box">
+            <div class="site-footer-info">
+                <p class="site-footer-info__text">(주)비알코리아</p>
+                <p class="site-footer-info__text">서울특별시 서초구 남부순환로 2620(양재동 11-149번지)</p>
+                <p class="site-footer-info__text">080-555-3131</p>
+                <p class="site-footer-info__text">Copyright © 2023 BRKOREA Company. All Rights Reserved.</p>
+            </div>
+        </div>
+        <div class="site-footer__box">
+            <nav class="site-footer-sns">
+                <ul class="site-footer-sns__list">
+                    <li class="site-footer-sns__item">
+                        <a href="https://www.facebook.com/baskinrobbinskr/?locale=ko_KR" class="site-footer-sns__link">
+                            <img src="./베스킨라빈스/btn_facebook.png" style="width: 37px;height: 37px;">
+                        </a>
+                    </li>
+                    <li class="site-footer-sns__item">
+                        <a href="https://www.instagram.com/accounts/login/?next=%2Fbaskinrobbinskorea%2F&source=omni_redirect" class="site-footer-sns__link">
+                            <img src="./베스킨라빈스/btn_instargram.png" style="width: 37px;height: 37px;">
+                        </a>
+                    </li>
+                    <li class="site-footer-sns__item">
+                        <a href="https://x.com/baskinrobbinskr" class="site-footer-sns__link">
+                            <img src="./베스킨라빈스/btn_twitter.png" style="width: 37px;height: 37px;">
+                        </a>
+                    </li>
+                    <li class="site-footer-sns__item">
+                        <a href="https://www.youtube.com/channel/UCdUlCaxi7gx9Q-WDVDe30YA" class="site-footer-sns__link">
+                            <img src="./베스킨라빈스/btn_youtube.png" style="width: 37px;height: 37px;">
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+      <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var heroswiper = new Swiper(".heroSwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+      },
+    });
+  </script>
+  <!-- Initialize Swiper -->
+  <script>
+    var collabswiper = new Swiper(".collabSwiper", {
+      rewind: true,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+   <script>
+    var membershipSwiper = new Swiper(".membershipSwiper", {
+      slidesPerView: 3,
+      centeredSlides: true,
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        type: "fraction",
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+
+    var appendNumber = 4;
+    var prependNumber = 1;
+    document
+      .querySelector(".prepend-2-slides")
+      .addEventListener("click", function (e) {
+        e.preventDefault();
+        swiper.prependSlide([
+          '<div class="swiper-slide">Slide ' + --prependNumber + "</div>",
+          '<div class="swiper-slide">Slide ' + --prependNumber + "</div>",
+        ]);
+      });
+    document
+      .querySelector(".prepend-slide")
+      .addEventListener("click", function (e) {
+        e.preventDefault();
+        swiper.prependSlide(
+          '<div class="swiper-slide">Slide ' + --prependNumber + "</div>"
+        );
+      });
+    document
+      .querySelector(".append-slide")
+      .addEventListener("click", function (e) {
+        e.preventDefault();
+        swiper.appendSlide(
+          '<div class="swiper-slide">Slide ' + ++appendNumber + "</div>"
+        );
+      });
+    document
+      .querySelector(".append-2-slides")
+      .addEventListener("click", function (e) {
+        e.preventDefault();
+        swiper.appendSlide([
+          '<div class="swiper-slide">Slide ' + ++appendNumber + "</div>",
+          '<div class="swiper-slide">Slide ' + ++appendNumber + "</div>",
+        ]);
+      });
+  </script>
+</body>
+</html>
